@@ -1,0 +1,46 @@
+body{
+   background-color: #F6F7F8 ;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 300px minmax(480px, 1fr) 320px;
+  gap: 18px;
+  padding: 20px 28px 24px;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: start;
+}
+
+.patients-panel {
+  min-width: 0;
+}
+
+.diagnosis-panel {
+  min-width: 0;
+}
+
+.details-panel {
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-grid {
+    grid-template-columns: 260px minmax(420px, 1fr);
+  }
+
+  .details-panel {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patients-panel,
+  .details-panel {
+    grid-column: auto;
+  }
+}
