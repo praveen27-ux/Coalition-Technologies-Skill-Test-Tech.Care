@@ -1,4 +1,8 @@
-# Getting Started with Create React App
+# Coalition-Technologies-Skill-Test-Tech.Care
+
+This repository contains the React application for the Coalition Technologies skill test.
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
